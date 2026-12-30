@@ -73,6 +73,13 @@ __all__ = [
     "ApiKeyError",
     "ApiAttributeError",
     "ApiException",
+    "BadRequestException",
+    "NotFoundException",
+    "UnauthorizedException",
+    "ForbiddenException",
+    "ServiceException",
+    "ConflictException",
+    "UnprocessableEntityException",
     "AccessSchedule",
     "ActivityLogEntry",
     "ActivityLogEntryMessage",
@@ -491,6 +498,13 @@ from jellyfin.exceptions import ApiValueError as ApiValueError
 from jellyfin.exceptions import ApiKeyError as ApiKeyError
 from jellyfin.exceptions import ApiAttributeError as ApiAttributeError
 from jellyfin.exceptions import ApiException as ApiException
+from jellyfin.exceptions import BadRequestException as BadRequestException
+from jellyfin.exceptions import NotFoundException as NotFoundException
+from jellyfin.exceptions import UnauthorizedException as UnauthorizedException
+from jellyfin.exceptions import ForbiddenException as ForbiddenException
+from jellyfin.exceptions import ServiceException as ServiceException
+from jellyfin.exceptions import ConflictException as ConflictException
+from jellyfin.exceptions import UnprocessableEntityException as UnprocessableEntityException
 
 # import models into sdk package
 from jellyfin.models.access_schedule import AccessSchedule as AccessSchedule
